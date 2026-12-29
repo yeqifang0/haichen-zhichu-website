@@ -236,7 +236,7 @@ h3.title-md { font-size: clamp(19px, 1.7vw, 22px); line-height: 1.5; font-weight
   height: var(--header-h);
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 16px;
 }
 
 .brand { display: flex; align-items: center; gap: 12px; flex: none; }
@@ -246,6 +246,12 @@ h3.title-md { font-size: clamp(19px, 1.7vw, 22px); line-height: 1.5; font-weight
   gap: 13px;
   flex: none;
   min-width: 0;
+}
+.brand-logo {
+  height: 50px;
+  width: auto;
+  display: block;
+  flex: none;
 }
 .brand-mark { width: 48px; height: 48px; flex: none; display: block; }
 .brand-mark svg { width: 100%; height: 100%; display: block; }
@@ -1176,6 +1182,7 @@ body.nav-open .mobile-nav { opacity: 1; visibility: visible; transform: none; }
 }
 .login-card .lc-head { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
 .login-card .lc-head .brand-mark { width: 40px; height: 40px; }
+.login-logo { height: 36px; width: auto; display: block; flex: none; }
 .login-card h2 { font-size: 22px; font-weight: 700; }
 .login-card .lc-sub { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.7; }
 
@@ -1452,6 +1459,8 @@ table.data .status {
   color: #7f97ad;
   margin-top: 5px;
 }
+.footer-logo { display: inline-block; }
+.footer-logo img { height: 52px; width: auto; display: block; }
 .footer-desc { margin-top: 16px; line-height: 1.85; color: #8aa1b7; max-width: 330px; font-size: 14px; }
 .footer-col h4 {
   color: #fff;
@@ -1554,11 +1563,12 @@ table.data .status {
   }
   .brand-block { display: contents; }
   .brand-text { display: contents; }
+  .brand-logo { grid-row: 1; grid-column: 1; height: 34px; width: auto; }
   .brand-mark { grid-row: 1; grid-column: 1; width: 38px; height: 38px; }
   .brand-name {
     grid-row: 1;
     grid-column: 2;
-    font-size: clamp(13.5px, 3.9vw, 15.5px);
+    font-size: clamp(13px, 3.6vw, 14px);
     letter-spacing: 0;
     white-space: nowrap;
   }

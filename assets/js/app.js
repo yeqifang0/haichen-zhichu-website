@@ -428,7 +428,7 @@
           <div class="login-wrap" id="loginWrap">
             <div class="login-card reveal">
               <div class="lc-head">
-                <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="40" height="40" />
+                <img class="login-logo" src="assets/img/logo.png" srcset="assets/img/logo@2x.png 2x, assets/img/logo@3x.png 3x" width="67" height="36" alt="海辰智储" />
                 <h2>登录 CFS 查询系统</h2>
               </div>
               <p class="lc-sub">请输入您的查询账号，登录后可查询进仓与装箱信息。</p>
