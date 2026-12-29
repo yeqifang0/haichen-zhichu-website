@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="海辰智储仓库位置示意图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f7fb" />
+      <stop offset="1" stop-color="#e6eff7" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#d8e5f0" stroke-width="1" />
+    </pattern>
+    <filter id="pinShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0b3054" flood-opacity=".28" />
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#12b5c9" />
+    </marker>
+  </defs>
+
+  <rect width="1000" height="620" fill="url(#bg)" />
+  <rect width="1000" height="620" fill="url(#grid)" opacity=".75" />
+
+  <!-- 外环线 A20 -->
+  <g>
+    <path d="M0 118C120 104 190 86 300 74 420 60 520 112 640 108 760 104 860 82 1000 64" fill="none" stroke="#c9d8e6" stroke-width="26" stroke-linecap="round" />
+    <path d="M0 118C120 104 190 86 300 74 420 60 520 112 640 108 760 104 860 82 1000 64" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="14 12" opacity=".9" />
+    <text x="46" y="92" font-size="20" font-family="Arial, 'PingFang SC', sans-serif" fill="#6c8299" letter-spacing="2">外环线 A20</text>
+    <text x="466" y="82" font-size="20" font-family="Arial, 'PingFang SC', sans-serif" fill="#6c8299" letter-spacing="2">外环线 A20</text>
+    <text x="824" y="46" font-size="19" font-family="Arial, 'PingFang SC', sans-serif" fill="#6c8299">→ 机场</text>
+  </g>
+
+  <!-- 杨高北路 / 洲海路 -->
+  <g stroke="#c9d8e6" stroke-width="14" stroke-linecap="round">
+    <path d="M232 8 318 92" />
+    <path d="M748 20 726 96" />
+  </g>
+  <text x="240" y="20" font-size="19" fill="#6c8299" transform="rotate(42 240 20)">杨高北路</text>
+  <text x="758" y="58" font-size="19" fill="#6c8299">洲海路</text>
+
+  <!-- 海徐路 -->
+  <g stroke="#d5e2ee" stroke-width="12" stroke-linecap="round">
+    <path d="M150 128 150 610" />
+  </g>
+  <text x="162" y="230" font-size="19" fill="#8298ad">海徐路</text>
+
+  <!-- 港城路（主干道） -->
+  <g>
+    <path d="M446 96 452 610" fill="none" stroke="#b9cfe2" stroke-width="22" stroke-linecap="round" />
+    <path d="M446 96 452 610" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="16 14" opacity=".9" />
+    <text x="470" y="296" font-size="23" fill="#3c5165" letter-spacing="4">港城路</text>
+  </g>
+
+  <!-- 浦东北路 / 江东路 / 双江路 -->
+  <g stroke="#d5e2ee" stroke-width="12" stroke-linecap="round">
+    <path d="M120 330 1000 322" />
+    <path d="M120 470 720 464" />
+    <path d="M120 576 700 570" />
+  </g>
+  <text x="700" y="308" font-size="19" fill="#8298ad">浦东北路</text>
+  <text x="236" y="452" font-size="19" fill="#8298ad">江东路</text>
+  <text x="556" y="558" font-size="19" fill="#8298ad">双江路</text>
+
+  <!-- 港城路行驶方向 -->
+  <path d="M446 190 448 250" stroke="#12b5c9" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".85" />
+  <path d="M450 520 452 578" stroke="#12b5c9" stroke-width="3" fill="none" marker-end="url(#arrow)" opacity=".85" />
+
+  <!-- 码头区域标签 -->
+  <g font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" text-anchor="middle">
+    <g>
+      <rect x="184" y="128" width="122" height="42" rx="9" fill="#ffffff" stroke="#b9cfe2" />
+      <text x="245" y="156" fill="#3c5165">外高桥一期</text>
+    </g>
+    <g>
+      <rect x="52" y="128" width="122" height="42" rx="9" fill="#ffffff" stroke="#b9cfe2" />
+      <text x="113" y="156" fill="#3c5165">外高桥二期</text>
+    </g>
+    <g>
+      <rect x="672" y="122" width="122" height="42" rx="9" fill="#ffffff" stroke="#b9cfe2" />
+      <text x="733" y="150" fill="#3c5165">外高桥四期</text>
+    </g>
+    <g>
+      <rect x="804" y="122" width="122" height="42" rx="9" fill="#ffffff" stroke="#b9cfe2" />
+      <text x="865" y="150" fill="#3c5165">外高桥五期</text>
+    </g>
+  </g>
+
+  <!-- 华发港城堆场 -->
+  <g>
+    <rect x="478" y="492" width="192" height="42" rx="9" fill="#ffffff" stroke="#c9d8e6" />
+    <text x="574" y="519" font-size="19" text-anchor="middle" fill="#5a6b7d" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">华发港城堆场</text>
+  </g>
+
+  <!-- 海辰仓库标记 -->
+  <g filter="url(#pinShadow)">
+    <circle cx="486" cy="424" r="30" fill="#0b5fae" />
+    <circle cx="486" cy="424" r="20" fill="#12b5c9" opacity=".35" />
+    <path d="M486 396c-9.4 0-17 7.6-17 17 0 12.8 17 28 17 28s17-15.2 17-28c0-9.4-7.6-17-17-17z" fill="#ffffff" />
+    <circle cx="486" cy="413" r="6" fill="#0b5fae" />
+  </g>
+
+  <!-- 仓库名称标签 -->
+  <g>
+    <rect x="524" y="392" width="256" height="76" rx="12" fill="#071f36" />
+    <text x="544" y="422" font-size="23" font-weight="600" fill="#ffffff" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">海辰智储仓库</text>
+    <text x="544" y="450" font-size="18" fill="#8fc6e8" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif">港城路2366号</text>
+  </g>
+
+  <!-- 指北针 -->
+  <g transform="translate(922 500)">
+    <circle r="26" fill="#ffffff" stroke="#dbe6f0" />
+    <path d="M0 -14 7 6 0 2 -7 6z" fill="#0b5fae" />
+    <text y="20" font-size="11" text-anchor="middle" fill="#8298ad">N</text>
+  </g>
+
+  <!-- 图例 -->
+  <g font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#8298ad">
+    <circle cx="44" cy="598" r="6" fill="#0b5fae" />
+    <text x="60" y="604">仓库位置</text>
+    <rect x="152" y="592" width="20" height="13" rx="3" fill="#c9d8e6" />
+    <text x="182" y="604">主要道路</text>
+    <rect x="288" y="592" width="20" height="13" rx="3" fill="#ffffff" stroke="#b9cfe2" />
+    <text x="318" y="604">码头 / 堆场</text>
+    <text x="806" y="604" font-size="16">示意图，非精确比例</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+
+# 本地原始素材（网站使用 assets/img 下的压缩版本，无需上传）
+海辰智.png
+海辰智储.png
+海辰智储科.png
+
+# 需求文档（本地留存，不上传）
+*.docx
