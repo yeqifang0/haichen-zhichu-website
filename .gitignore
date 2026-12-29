@@ -8,3 +8,6 @@ Thumbs.db
 
 # 需求文档（本地留存，不上传）
 *.docx
+
+# 本地预览分享包
+.trae-html-share-packages/

@@ -428,19 +428,7 @@
           <div class="login-wrap" id="loginWrap">
             <div class="login-card reveal">
               <div class="lc-head">
-                <span class="brand-mark">
-                  <svg viewBox="0 0 56 56" aria-hidden="true">
-                    <defs>
-                      <linearGradient id="loginGrad" x1="0" y1="0" x2="1" y2="1">
-                        <stop offset="0" stop-color="#0b5fae" /><stop offset="1" stop-color="#12b5c9" />
-                      </linearGradient>
-                    </defs>
-                    <rect width="56" height="56" rx="14" fill="url(#loginGrad)" />
-                    <path d="M12 24.5 28 15l16 9.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
-                    <rect x="15" y="25.5" width="26" height="15.5" rx="2" fill="none" stroke="#fff" stroke-width="2.3" />
-                    <path d="M23.7 25.5v15.5M32.3 25.5v15.5" stroke="#fff" stroke-width="1.5" opacity=".75" />
-                  </svg>
-                </span>
+                <img class="brand-mark" src="assets/img/logo-mark.svg" alt="" width="40" height="40" />
                 <h2>登录 CFS 查询系统</h2>
               </div>
               <p class="lc-sub">请输入您的查询账号，登录后可查询进仓与装箱信息。</p>
